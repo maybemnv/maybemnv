@@ -7,7 +7,6 @@
 <p align="center">
   AI systems · backend · reliability · occasionally unnecessary infrastructure
 </p>
-
 <p align="center">
   Core Engineer @ Analytics Depot · Building Replex
 </p>
