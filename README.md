@@ -25,7 +25,7 @@ Most of my time goes into AI agents, backend systems, evals, retrieval,
 data pipelines, async workers, and figuring out why something that worked
 perfectly five minutes ago has suddenly developed free will.
 
-Currently Tokenmaxxing @Analytics Depot.
+Currently Tokenmaxxing @Analytics Depot & @ Social-Guap.
 Outside work I build whatever rabbit hole looks interesting enough.
 
 ## Main Stack
@@ -171,7 +171,7 @@ receipts: selfie to personal gallery in under 5 seconds, 512-d embeddings, event
 
 ## operating conditions
 
-- day job: Core Engineer @ Analytics Depot, building Replex
+- day job: Core Engineer @ Analytics Depot, building DevX Studios
 - after hours: side quests above, quality varies with curiosity
 - best way to reach me: email, linked up top
 - currently not: opening Kdenlive
