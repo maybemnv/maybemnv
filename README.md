@@ -8,7 +8,7 @@
   AI systems · backend · reliability · occasionally unnecessary infrastructure
 </p>
 <p align="center">
-  Core Engineer @ Analytics Depot · Building Replex
+  Core Engineer @ Analytics Depot & @Social-Guap · Building DevX Studio
 </p>
 
 <p align="center">
